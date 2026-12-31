@@ -9,5 +9,6 @@ export default class NoSuchUrlError extends Error {
         this.message = message
     }
 
+    //throw new NoSuchUrlError("message")
 
 }
