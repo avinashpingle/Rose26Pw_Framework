@@ -61,7 +61,7 @@ export default defineConfig({
       name: 'chromium',
       use: {
         ...devices['Desktop Chrome'],
-        headless: false
+        headless: process.env.CI ? true : false
       },
     },
     {
@@ -69,7 +69,7 @@ export default defineConfig({
       testDir: './tests',
       use: {
         ...devices['Desktop Chrome'],
-        headless: false
+        headless: process.env.CI ? true : false
       },
     },
   
