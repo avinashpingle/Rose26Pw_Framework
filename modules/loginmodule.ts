@@ -14,7 +14,7 @@ export class LoginModule {
         let username = process.env.username
         let password = process.env.password
         if (username) {
-            loginPage.enterUserName(username)
+            await loginPage.enterUserName(username)
         } else {
             logger.debug("Logging in using default admin username and password")
             await loginPage.enterUserName('admin')
@@ -22,7 +22,7 @@ export class LoginModule {
         if (password)
             await loginPage.enterPassword(password)
         else {
-            await loginPage.enterUserName('admin123')
+            await loginPage.enterPassword('admin123')
         }
 
         await loginPage.clickOnLoginBtn()
