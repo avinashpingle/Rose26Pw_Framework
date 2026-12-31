@@ -23,7 +23,8 @@
     "@types/node": "^26.6.5",
     "allure-commandline": "^2.46.1",
     "allure-playwright": "^3.14.0",
-    "playwright-bdd": "^9.2.1"
+    "playwright-bdd": "^9.2.1",
+    "typescript": "^7.1.2"
   },
   "dependencies": {
     "dotenv": "^18.0.9",
