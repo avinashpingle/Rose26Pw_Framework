@@ -57,9 +57,6 @@ export class PIMMenuPage {
         await this.page.goto(this.url)
     }
 
-    async clickOnPIMMenue() {
-     await this.pimMenu.click()
-    }
     // Left side menu
     async clickPIMMenu() {
         await this.pimMenu.click()
