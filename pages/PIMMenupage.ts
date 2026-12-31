@@ -1,6 +1,7 @@
 import { Page, Locator } from '@playwright/test';
 
 export class PIMMenuPage {
+   
 
     readonly page: Page
     readonly url = 'https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList'
@@ -56,6 +57,9 @@ export class PIMMenuPage {
         await this.page.goto(this.url)
     }
 
+    async clickOnPIMMenue() {
+     await this.pimMenu.click()
+    }
     // Left side menu
     async clickPIMMenu() {
         await this.pimMenu.click()
